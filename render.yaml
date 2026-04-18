@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: practica-final-devops
+    runtime: docker
+    plan: free
+    autoDeploy: false
