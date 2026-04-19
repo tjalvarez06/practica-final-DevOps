@@ -63,8 +63,6 @@ Configurar estos secretos en el repositorio de GitHub:
 
 ## URL de produccion
 
-Cuando la aplicacion este desplegada, pegar aqui la URL publica:
-
 ```text
-https://TU-APP.onrender.com
+https://practica-final-devops-n62l.onrender.com
 ```
